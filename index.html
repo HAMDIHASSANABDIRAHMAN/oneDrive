@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xaaris Travels</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"> 
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-10 py-5 bg-white shadow-md sticky top-0 z-50">
+    <h1 class="text-2xl font-bold text-teal-700">Xaaris. Travels</h1>
+    <ul class="hidden md:flex gap-8 text-gray-700">
+      <li><a href="#home" class="hover:text-teal-600">Home</a></li>
+      <!-- <li><a href="#flights" class="hover:text-teal-600">Flights</a></li> -->
+      <!-- <li><a href="#hotels" class="hover:text-teal-600">Hotels</a></li> -->
+      <!-- <li><a href="#discover" class="hover:text-teal-600">Discover</a></li> -->
+      <li><a href="#about" class="hover:text-teal-600">About</a></li>
+      <!-- <li><a href="#contact" class="hover:text-teal-600">Contact</a></li> -->
+    </ul>
+    <div class="flex gap-4 items-center">
+      <a href="#" class="text-teal-600 hover:underline">Login</a>
+      <a href="#" class="bg-teal-600 text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">Sign Up</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative h-[80vh] flex flex-col justify-center items-center text-center bg-cover bg-center"
+    style="background-image:url('https://i.pinimg.com/1200x/c1/1b/e3/c11be39927586a4704535b941aa707d1.jpg')">
+    <div class="absolute inset-0 bg-black/40"></div>
+    <h1 class="text-white text-4xl md:text-6xl font-bold z-10">Don't call it a dream. Call it a plan</h1>
+    <p class="text-gray-100 text-lg mt-4 z-10 w-2/3">Travel the way you wish with Xaaris Travels helping you discover, live and travel at your own pace.</p>
+    <a href="#discover" class="mt-8 bg-teal-600 text-white px-6 py-3 rounded-full hover:bg-teal-700 z-10 transition">Find Trip Now</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-white px-8 md:px-20">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <img src="https://i.pinimg.com/736x/86/4a/51/864a51528936d34406079e681232ccfe.jpg" class="rounded-2xl shadow-lg" />
+      <div>
+        <h2 class="text-3xl font-bold text-teal-700 mb-4">Plan Your Perfect Trip</h2>
+        <p class="text-gray-600 mb-6">Are you looking for an adventurous travel, or just carrying your work alongside you while you travel and explore new places, then your perfect trip is one with us.</p>
+        <div class="grid grid-cols-2 gap-6">
+          <div><p class="text-2xl font-bold text-teal-600">150+</p><p>Flight Destinations</p></div>
+          <div><p class="text-2xl font-bold text-teal-600">250+</p><p>Hotels</p></div>
+          <div><p class="text-2xl font-bold text-teal-600">80</p><p>Elite Transportation</p></div>
+          <div><p class="text-2xl font-bold text-teal-600">40+</p><p>Dream Places</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Discover Section -->
+  <section id="discover" class="py-20 bg-gray-100 text-center">
+    <h2 class="text-3xl font-bold text-teal-700 mb-10">Discover Your Love</h2>
+    <div class="grid md:grid-cols-3 gap-8 px-8 md:px-20">
+      <div class="relative overflow-hidden rounded-xl shadow-lg">
+        <img src="https://i.pinimg.com/736x/9e/6e/38/9e6e38f203c8cbfb0eb802b0f160305f.jpg" class="w-full h-72 object-cover hover:scale-110 transition" />
+        <div class="absolute bottom-0 bg-black/50 w-full text-white py-4">Mogadishu, Somalia</div>
+      </div>
+      <div class="relative overflow-hidden rounded-xl shadow-lg">
+        <img src="https://i.pinimg.com/736x/27/f7/b9/27f7b945b6b15ad0655dd567d8dc4e4e.jpg" class="w-full h-72 object-cover hover:scale-110 transition" />
+        <div class="absolute bottom-0 bg-black/50 w-full text-white py-4">Nairobi, Kenya</div>
+      </div>
+      <div class="relative overflow-hidden rounded-xl shadow-lg">
+        <img src="https://images.unsplash.com/photo-1431274172761-fca41d930114?w=600&fit=crop" class="w-full h-72 object-cover hover:scale-110 transition" />
+        <div class="absolute bottom-0 bg-black/50 w-full text-white py-4">Paris, France</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flights and Hotels -->
+  <section id="flights" class="py-20 px-8 md:px-20 bg-white">
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="relative rounded-xl overflow-hidden shadow-lg">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&fit=crop" class="h-96 w-full object-cover" />
+        <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white">
+          <h3 class="text-2xl font-bold">Flights</h3>
+          <p class="mt-2">Search flights & book for your amazing trips.</p>
+          <button class="mt-4 bg-teal-600 px-5 py-2 rounded-lg hover:bg-teal-700">Show Flights</button>
+        </div>
+      </div>
+      <div class="relative rounded-xl overflow-hidden shadow-lg">
+        <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800&fit=crop" class="h-96 w-full object-cover" />
+        <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white">
+          <h3 class="text-2xl font-bold">Hotels</h3>
+          <p class="mt-2">Search our best hotels & book your dream stay.</p>
+          <button class="mt-4 bg-teal-600 px-5 py-2 rounded-lg hover:bg-teal-700">Show Hotels</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20 bg-gray-100 text-center">
+    <h2 class="text-3xl font-bold text-teal-700 mb-8">What They Say About Us</h2>
+    <p class="max-w-2xl mx-auto text-gray-600">"A real sense of community, nurtured" — Really appreciate the help and support from the staff during my trips. Very helpful and always available when needed.</p>
+    <div class="flex justify-center mt-8 space-x-4">
+                <img src="https://i.pinimg.com/736x/ac/c2/c6/acc2c6efb2a2cf20c0b976ba614a594f.jpg" alt="About Phnes Travels">
+                <img src="https://i.pinimg.com/736x/ac/c2/c6/acc2c6efb2a2cf20c0b976ba614a594f.jpg" alt="About Phnes Travels">
+                 <!-- <img src="https://i.pinimg.com/736x/ac/c2/c6/acc2c6efb2a2cf20c0b976ba614a594f.jpg" alt="About Phnes Travels">
+                <img src="https://i.pinimg.com/736x/ac/c2/c6/acc2c6efb2a2cf20c0b976ba614a594f.jpg" alt="About Phnes Travels"> -->
+    </div> 
+    <h4 class="mt-4 font-semibold text-teal-600">XAARIS POI</h4>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-teal-800 text-white py-12">
+    <div class="max-w-6xl mx-auto px-8 grid md:grid-cols-4 gap-10">
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Xaaris. Travels</h3>
+        <p>Helping you explore the world at your own pace.</p>
+        <div class="flex gap-4 mt-4">
+          <i class="fa-brands fa-facebook hover:text-gray-300"></i>
+          <i class="fa-brands fa-instagram hover:text-gray-300"></i>
+          <i class="fa-brands fa-twitter hover:text-gray-300"></i>
+          <i class="fa-brands fa-whatsapp hover:text-gray-300"></i>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Links</h4>
+        <ul class="space-y-2">
+          <li><a href="#flights" class="hover:text-gray-300">Flights</a></li>
+          <li><a href="#hotels" class="hover:text-gray-300">Hotels</a></li>
+          <li><a href="#discover" class="hover:text-gray-300">Discover</a></li>
+          <li><a href="#about" class="hover:text-gray-300">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Activities</h4>
+        <ul class="space-y-2">
+          <li>Tour</li>
+          <li>Kayaking</li>
+          <li>Cruising & Sailing</li>
+          <li>Multi-activities</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Contact</h4>
+        <p>Address: D.Hodan Km4</p>
+        <p>Phone: 61 4 176 665</p>
+        <p>Email: Xariscade@gmail.com</p>
+        <p>Maps: Mogadishu City, Somalia</p>
+      </div>
+    </div>
+    <p class="text-center mt-8 text-sm text-gray-300">© 2025 Xaaris Travels — All rights reserved</p>
+  </footer>
+
+</body>
+</html>
